@@ -56,3 +56,10 @@
 - I am running the headline test a second time as Batch 2, with a screenshot of every chat taken while it is still open. Everything else matches the plan and Batch 1, with the same two prompts (ab-test/headline/prompt-a.txt and prompt-b.txt), the same model and setting (Claude Sonnet 5.5 at Medium, a new incognito chat per trial), and the same committed random order (ab-test/headline/assignments.csv).
 - Batch 1 (November 9) stays the primary result named in the plan. Batch 2 will be reported in full alongside it, whatever it shows, with no trial dropped or rerun.
 - One difference I already know about is that claude.ai now shows a short "checking formatting preferences" step before each answer, which did not appear on November 9. The rating is read from the first line of the answer that follows that step, and the full text of every chat is kept.
+
+## November 29, 2026, Batch 2 run
+
+- All 100 Batch 2 trials ran on November 29 from about 1.25 pm to 1.40 pm Central Time, in the order of ab-test/headline/assignments.csv. Every trial used its own new incognito chat with Claude Sonnet 5.5 at Medium, and the prompt was checked against the committed file before each send.
+- A screenshot of every chat was taken while it was open. I added a small yellow label to each screenshot showing the batch, trial number, version, and time, because the collapsed prompt does not show which version the visitor saw.
+- All 100 answers held a valid rating, so none were dropped or rerun, and the run was not stopped early. Results are in ab-test/headline/results-batch2.csv, with the full text shown in each chat, including the new preference-check line.
+- Three steps in the browser ran a trial at a time in groups, so a few screenshots came out of order when saved. I put them back in order by the trial number printed on each label.
