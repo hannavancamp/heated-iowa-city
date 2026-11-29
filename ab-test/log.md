@@ -49,3 +49,10 @@
 - Before each send, the runner confirmed the model read Sonnet 5.5 Medium, the chat was incognito, and the message box matched the committed prompt exactly. Every trial used its own new chat.
 - All 100 answers began with a whole number from 1 to 7, so no trial was invalid, and none was rerun or dropped. The run was not stopped early, and nothing about the setup changed during it.
 - Observation recorded after the run, not a change to the data. The only ratings other than 6 were five ratings of 5, all in version B, all in trials 74 to 80, which ran within about two minutes of each other. None of those five answers mentions the headline or the no-membership wording. This clustering is reported as a possible short-lived shift in the model's answers and is kept in the data exactly as recorded.
+
+## November 29, 2026, Batch 2 planned before it runs
+
+- Professor Nozari now requires screenshots of the AI chats. The November 9 chats were incognito and no longer exist, so they cannot be screenshotted.
+- I am running the headline test a second time as Batch 2, with a screenshot of every chat taken while it is still open. Everything else matches the plan and Batch 1, with the same two prompts (ab-test/headline/prompt-a.txt and prompt-b.txt), the same model and setting (Claude Sonnet 5.5 at Medium, a new incognito chat per trial), and the same committed random order (ab-test/headline/assignments.csv).
+- Batch 1 (November 9) stays the primary result named in the plan. Batch 2 will be reported in full alongside it, whatever it shows, with no trial dropped or rerun.
+- One difference I already know about is that claude.ai now shows a short "checking formatting preferences" step before each answer, which did not appear on November 9. The rating is read from the first line of the answer that follows that step, and the full text of every chat is kept.
