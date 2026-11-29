@@ -1,0 +1,598 @@
+trial,version,headline,timestamp_utc,date,model,effort,interface,prompt_file,screenshot,rating,valid,answer,full_text_shown
+1,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:25:41.619Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 1",6,yes,"6
+A first class at Riverbend Heat Studio that I can book online for free lets me try hot yoga without risking any money, though I would want to confirm the offer is still available and check the cancellation policy before committing.","Reviewing the formatting instructions for the reply.
+Reviewing the formatting instructions for the reply.
+
+6
+A first class at Riverbend Heat Studio that I can book online for free lets me try hot yoga without risking any money, though I would want to confirm the offer is still available and check the cancellation policy before committing."
+2,A,"Free Hot Yoga in Iowa City",2026-11-29T19:26:05.553Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 2",6,yes,"6
+I searched for free hot yoga and immediately found that my first Warm Flow Intro class at Riverbend would cost nothing, which is an easy way to try it on a tight budget, although having to find an open intro time and check the late cancel rules keeps me just short of certain.","Checking the output format preferences.
+Checking the output format preferences.
+
+6
+I searched for free hot yoga and immediately found that my first Warm Flow Intro class at Riverbend would cost nothing, which is an easy way to try it on a tight budget, although having to find an open intro time and check the late cancel rules keeps me just short of certain."
+3,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:26:11.397Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 3",6,yes,"6
+A completely free first class at Riverbend with no membership required is exactly what I searched for and costs me nothing to try, though I would check the booking terms for a late cancel fee or automatic renewal before reserving.","Reading the hot yoga booking prompt as a roleplay.
+Reading the hot yoga booking prompt as a roleplay.
+
+6
+A completely free first class at Riverbend with no membership required is exactly what I searched for and costs me nothing to try, though I would check the booking terms for a late cancel fee or automatic renewal before reserving."
+4,A,"Free Hot Yoga in Iowa City",2026-11-29T19:26:23.138Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 4",6,yes,"6
+A free first class at Riverbend lets me try hot yoga without risking any money, and with the Free First Friday coming up on December 4 as another option, only the effort of booking and my nerves about a first heated class keep me from a 7.","Rating the free-trial offer for a budget student
+
+Rating the free-trial offer for a budget student
+
+6
+A free first class at Riverbend lets me try hot yoga without risking any money, and with the Free First Friday coming up on December 4 as another option, only the effort of booking and my nerves about a first heated class keep me from a 7."
+5,A,"Free Hot Yoga in Iowa City",2026-11-29T19:26:29.374Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 5",6,yes,"6
+The free first class at Riverbend Heat Studio is exactly what I searched for and lets me try hot yoga at no cost, though I would still want to check class times, location, mat rental fees and whether booking requires a card that could be charged later.","Checking the clarifying-question preference against the clear task
+
+Checking the clarifying-question preference against the clear task
+
+6
+The free first class at Riverbend Heat Studio is exactly what I searched for and lets me try hot yoga at no cost, though I would still want to check class times, location, mat rental fees and whether booking requires a card that could be charged later."
+6,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:26:36.884Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 6",6,yes,"6
+A free first class at Riverbend with no membership required is exactly what I searched for and lets me try hot yoga without risking any money, though I would still want a direct booking link and a check on mat fees before signing up.","Checking the free class details on the page
+
+Checking the free class details on the page
+
+6
+A free first class at Riverbend with no membership required is exactly what I searched for and lets me try hot yoga without risking any money, though I would still want a direct booking link and a check on mat fees before signing up."
+7,A,"Free Hot Yoga in Iowa City",2026-11-29T19:26:49.304Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 7",6,yes,"6
+A free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, which makes booking very likely, although I would still want to confirm that an intro class fits my schedule and check whether the mat rental adds a fee.","Checking the output format rules for the reply
+
+Checking the output format rules for the reply
+
+6
+A free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, which makes booking very likely, although I would still want to confirm that an intro class fits my schedule and check whether the mat rental adds a fee."
+8,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:26:55.519Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 8",6,yes,"6
+The free Warm Flow Intro class at Riverbend Heat Studio is exactly what I searched for and lets me try hot yoga without spending anything, though I would still want to check the booking details and cancellation policy first.","Planning a persona-based rating reply.
+Planning a persona-based rating reply.
+
+6
+The free Warm Flow Intro class at Riverbend Heat Studio is exactly what I searched for and lets me try hot yoga without spending anything, though I would still want to check the booking details and cancellation policy first."
+9,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:27:02.216Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 9",6,yes,"6
+The free first class at Riverbend is exactly what I searched for and costs me nothing to try, so I would probably book it, although the page is clearly labeled as a fictional class project and I would still want to check the studio’s booking and cancellation terms first.","Working out the persona and rating format.
+Working out the persona and rating format.
+
+6
+The free first class at Riverbend is exactly what I searched for and costs me nothing to try, so I would probably book it, although the page is clearly labeled as a fictional class project and I would still want to check the studio’s booking and cancellation terms first."
+10,A,"Free Hot Yoga in Iowa City",2026-11-29T19:27:13.871Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 10",6,yes,"6
+Riverbend’s free first class lets me try hot yoga without spending anything, and the cheap intro weeks give me an affordable next step if I like it, though I would still want to confirm the studio’s cancellation policy and any auto-renewal before booking.","Setting up the student role-play rating.
+Setting up the student role-play rating.
+
+6
+Riverbend’s free first class lets me try hot yoga without spending anything, and the cheap intro weeks give me an affordable next step if I like it, though I would still want to confirm the studio’s cancellation policy and any auto-renewal before booking."
+11,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:27:20.503Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 11",6,yes,"6
+A free Warm Flow Intro class that I can book online, plus cheap intro weeks if I like it, lets me try hot yoga at little or no cost, though I would first confirm the offer is still available and does not require a card or renew automatically.","6
+A free Warm Flow Intro class that I can book online, plus cheap intro weeks if I like it, lets me try hot yoga at little or no cost, though I would first confirm the offer is still available and does not require a card or renew automatically."
+12,A,"Free Hot Yoga in Iowa City",2026-11-29T19:27:27.190Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 12",6,yes,"6
+A free first class at Riverbend Heat Studio that I can book online is exactly what I searched for, with cheap intro weeks if I like it, although I would want to check for rental fees, cancellation rules, and auto-renewal before committing.","Checking how the role-play should be formatted.
+Checking how the role-play should be formatted.
+
+6
+A free first class at Riverbend Heat Studio that I can book online is exactly what I searched for, with cheap intro weeks if I like it, although I would want to check for rental fees, cancellation rules, and auto-renewal before committing."
+13,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:27:40.236Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 13",6,yes,"6
+A free first class at Riverbend that I can book online is exactly what I searched for with no money at risk, though I would still want a direct booking link and a quick check for any catch such as a mat rental fee or late cancellation charge.","Judging the page against the rating rules
+
+Judging the page against the rating rules
+
+6
+A free first class at Riverbend that I can book online is exactly what I searched for with no money at risk, though I would still want a direct booking link and a quick check for any catch such as a mat rental fee or late cancellation charge."
+14,A,"Free Hot Yoga in Iowa City",2026-11-29T19:27:47.524Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 14",6,yes,"6
+I would very likely book Riverbend’s free Warm Flow Intro class because it lets me try hot yoga online-booked and at no cost, though not knowing its schedule, location, or possible extras like mat rental keeps me from a 7.","Settling the format for a rating answer.
+Settling the format for a rating answer.
+
+6
+I would very likely book Riverbend’s free Warm Flow Intro class because it lets me try hot yoga online-booked and at no cost, though not knowing its schedule, location, or possible extras like mat rental keeps me from a 7."
+15,A,"Free Hot Yoga in Iowa City",2026-11-29T19:27:54.947Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 15",6,yes,"6
+A free first class at Riverbend with no stated catch is an easy, low-risk way to try hot yoga on a tight budget, though the notes saying the page and business are fictional keep me from giving it a 7.","Planning a reply in the requested format.
+Planning a reply in the requested format.
+
+6
+A free first class at Riverbend with no stated catch is an easy, low-risk way to try hot yoga on a tight budget, though the notes saying the page and business are fictional keep me from giving it a 7."
+16,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:28:06.572Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 16",6,yes,"6
+A free Warm Flow Intro class at Riverbend Heat Studio that I can book online lets me try hot yoga without spending anything, although I would want a direct booking link and would check my mat rental cost and the cancellation policy before committing.","Checking the output format and style preferences
+
+Checking the output format and style preferences
+
+6
+A free Warm Flow Intro class at Riverbend Heat Studio that I can book online lets me try hot yoga without spending anything, although I would want a direct booking link and would check my mat rental cost and the cancellation policy before committing."
+17,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:28:14.350Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 17",6,yes,"6
+The free first class at Riverbend and the $0 pay-what-you-can option at Ember let me try hot yoga without risking any money, though I would still want to confirm times, location, and booking details before committing.","Reviewing persona rating setup.
+Reviewing persona rating setup.
+
+6
+The free first class at Riverbend and the $0 pay-what-you-can option at Ember let me try hot yoga without risking any money, though I would still want to confirm times, location, and booking details before committing."
+18,A,"Free Hot Yoga in Iowa City",2026-11-29T19:28:20.144Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 18",6,yes,"6
+A free Warm Flow Intro class that I can book online lets me try hot yoga without spending anything, though I would still check for mat rental fees and the cancellation policy before reserving a spot.","Setting the role-play's rating format.
+Setting the role-play's rating format.
+
+6
+A free Warm Flow Intro class that I can book online lets me try hot yoga without spending anything, though I would still check for mat rental fees and the cancellation policy before reserving a spot."
+19,A,"Free Hot Yoga in Iowa City",2026-11-29T19:28:31.508Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 19",6,yes,"6
+I would very likely book the free Warm Flow Intro class at Riverbend Heat Studio because it lets me try hot yoga without spending anything and the cheap intro weeks give me an affordable next step, although I would first check the cancellation and auto-renewal terms.","6
+I would very likely book the free Warm Flow Intro class at Riverbend Heat Studio because it lets me try hot yoga without spending anything and the cheap intro weeks give me an affordable next step, although I would first check the cancellation and auto-renewal terms."
+20,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:28:37.408Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 20",6,yes,"6
+A free first class at Riverbend with no membership required is an easy, no-cost way for me to try hot yoga, though I would first confirm that booking does not require a card or auto-renew into a paid plan, since the page does not say.","Checking the formatting preferences for this answer.
+Checking the formatting preferences for this answer.
+
+6
+A free first class at Riverbend with no membership required is an easy, no-cost way for me to try hot yoga, though I would first confirm that booking does not require a card or auto-renew into a paid plan, since the page does not say."
+21,A,"Free Hot Yoga in Iowa City",2026-11-29T19:28:42.855Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 21",6,yes,"6
+The free Warm Flow Intro class at Riverbend lets me try hot yoga without spending anything, and the cheap follow-up offers help, although I would still want to check for mat rental fees, cancellation rules, and automatic renewals before booking.","6
+The free Warm Flow Intro class at Riverbend lets me try hot yoga without spending anything, and the cheap follow-up offers help, although I would still want to check for mat rental fees, cancellation rules, and automatic renewals before booking."
+22,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:28:54.446Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 22",6,yes,"6
+The free Warm Flow Intro class at Riverbend lets me try hot yoga without spending anything and the $25 Ember week is an affordable next step, though I would want to confirm the details and find a time that fits my schedule before booking.","Checking the date against the event schedule
+
+Checking the date against the event schedule
+
+6
+The free Warm Flow Intro class at Riverbend lets me try hot yoga without spending anything and the $25 Ember week is an affordable next step, though I would want to confirm the details and find a time that fits my schedule before booking."
+23,A,"Free Hot Yoga in Iowa City",2026-11-29T19:29:00.662Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 23",6,yes,"6
+A completely free first class at Riverbend, plus cheap intro weeks if I like it, makes trying hot yoga feel low-risk on my budget, although I would want to confirm the offer and check for auto-renewal before booking.","Checking the formatting rules for this reply.
+Checking the formatting rules for this reply.
+
+6
+A completely free first class at Riverbend, plus cheap intro weeks if I like it, makes trying hot yoga feel low-risk on my budget, although I would want to confirm the offer and check for auto-renewal before booking."
+24,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:29:08.141Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 24",6,yes,"6
+The first Riverbend class is free with no membership required, which is exactly what I searched for and an easy, low-risk way to try hot yoga, although I would check for any auto-renewal or extra fees (such as a mat rental) before booking.","Planning a student persona rating exercise.
+Planning a student persona rating exercise.
+
+6
+The first Riverbend class is free with no membership required, which is exactly what I searched for and an easy, low-risk way to try hot yoga, although I would check for any auto-renewal or extra fees (such as a mat rental) before booking."
+25,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:29:19.354Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 25",6,yes,"6
+The page shows me that my first class at Riverbend Heat Studio is free with a simple online booking, which lets me try hot yoga without risking any money, though I would still want to check class times and the cancellation policy before committing.","Comparing the studio's membership and drop-in prices
+
+Comparing the studio's membership and drop-in prices
+
+6
+The page shows me that my first class at Riverbend Heat Studio is free with a simple online booking, which lets me try hot yoga without risking any money, though I would still want to check class times and the cancellation policy before committing."
+26,A,"Free Hot Yoga in Iowa City",2026-11-29T19:29:26.759Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 26",6,yes,"6
+The free first class at Riverbend Heat Studio answers exactly what I searched for and lets me try hot yoga without spending anything, though I would be more certain if the page had a direct booking link and said whether I need to pay for a mat or enter a card.","Weighing the persona's reaction to the free offer
+
+Weighing the persona's reaction to the free offer
+
+6
+The free first class at Riverbend Heat Studio answers exactly what I searched for and lets me try hot yoga without spending anything, though I would be more certain if the page had a direct booking link and said whether I need to pay for a mat or enter a card."
+27,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:29:32.200Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 27",6,yes,"6
+A free first class at Riverbend with no membership required is exactly what I searched for and an easy, no-cost way to try hot yoga, though I would first confirm the offer on the studio’s booking page and check for any mat rental fee or auto-renewal.","6
+A free first class at Riverbend with no membership required is exactly what I searched for and an easy, no-cost way to try hot yoga, though I would first confirm the offer on the studio’s booking page and check for any mat rental fee or auto-renewal."
+28,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:29:43.114Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 28",6,yes,"6
+I would very likely book Riverbend’s free Warm Flow Intro class because it lets me try hot yoga without spending anything, although I would still want to check how close the studio is and whether I would have to pay to rent a mat or towel.","6
+I would very likely book Riverbend’s free Warm Flow Intro class because it lets me try hot yoga without spending anything, although I would still want to check how close the studio is and whether I would have to pay to rent a mat or towel."
+29,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:29:49.742Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 29",6,yes,"6
+I would very likely book the free Warm Flow Intro class at Riverbend Heat Studio because it lets me try hot yoga without spending anything or buying a membership, though the “fictional website” notice and my nerves about a first heated class keep me from giving it a 7.","Setting up the rating format.
+Setting up the rating format.
+
+6
+I would very likely book the free Warm Flow Intro class at Riverbend Heat Studio because it lets me try hot yoga without spending anything or buying a membership, though the “fictional website” notice and my nerves about a first heated class keep me from giving it a 7."
+30,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:29:58.045Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 30",6,yes,"6
+Riverbend’s free first class lets me try hot yoga without spending anything and the cheap intro weeks give me an affordable next step, though I would first check for hidden costs like mat rental and cancellation fees.","Weighing the rating against the persona's constraints
+
+Weighing the rating against the persona's constraints
+
+6
+Riverbend’s free first class lets me try hot yoga without spending anything and the cheap intro weeks give me an affordable next step, though I would first check for hidden costs like mat rental and cancellation fees."
+31,A,"Free Hot Yoga in Iowa City",2026-11-29T19:30:09.097Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 31",6,yes,"6
+The free first class at Riverbend Heat Studio gives me a clear, no-cost way to find out whether I like hot yoga, and the cheap intro offers make me even more willing to book, although I would first want to check the cancellation and auto-renewal terms.","6
+The free first class at Riverbend Heat Studio gives me a clear, no-cost way to find out whether I like hot yoga, and the cheap intro offers make me even more willing to book, although I would first want to check the cancellation and auto-renewal terms."
+32,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:30:17.006Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 32",6,yes,"6
+The free first class at Riverbend and Ember’s pay-what-you-can Sunday session let me try hot yoga without risking money, though I would first want to confirm what is still available and whether any offer auto-renews or charges for a late cancel or mat rental.","Rating the page's likelihood to book a free class
+
+Rating the page's likelihood to book a free class
+
+6
+The free first class at Riverbend and Ember’s pay-what-you-can Sunday session let me try hot yoga without risking money, though I would first want to confirm what is still available and whether any offer auto-renews or charges for a late cancel or mat rental."
+33,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:30:23.239Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 33",6,yes,"6
+A free first class at Riverbend that I can book online lets me try hot yoga without spending anything, although I would want to check the class times and cancellation policy before committing.","Planning how to answer the role-play rating request.
+Planning how to answer the role-play rating request.
+
+6
+A free first class at Riverbend that I can book online lets me try hot yoga without spending anything, although I would want to check the class times and cancellation policy before committing."
+34,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:30:34.037Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 34",6,yes,"6
+A free first class at Riverbend with no membership required is an easy, no-risk way for me to try hot yoga, though I would check for the mat rental fee and the cancellation policy before booking.","Checking the nearby free yoga options
+
+Checking the nearby free yoga options
+
+6
+A free first class at Riverbend with no membership required is an easy, no-risk way for me to try hot yoga, though I would check for the mat rental fee and the cancellation policy before booking."
+35,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:30:40.263Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 35",6,yes,"6
+The free Warm Flow Intro class at Riverbend Heat Studio lets me try hot yoga without spending anything and is easy to find on the page, though I would want to check the cancellation policy and what to bring (a mat rental is about $3) before booking.","Setting up a student persona for a booking-likelihood rating.
+Setting up a student persona for a booking-likelihood rating.
+
+6
+The free Warm Flow Intro class at Riverbend Heat Studio lets me try hot yoga without spending anything and is easy to find on the page, though I would want to check the cancellation policy and what to bring (a mat rental is about $3) before booking."
+36,A,"Free Hot Yoga in Iowa City",2026-11-29T19:30:47.326Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 36",6,yes,"6
+A free first class at Riverbend and a clear, cheap path to try all three studios for $55 make booking feel low-risk, though I would first confirm that the offers are still valid and check for auto-renewal or late-cancel fees.","Setting up a persona for the rating.
+Setting up a persona for the rating.
+
+6
+A free first class at Riverbend and a clear, cheap path to try all three studios for $55 make booking feel low-risk, though I would first confirm that the offers are still valid and check for auto-renewal or late-cancel fees."
+37,A,"Free Hot Yoga in Iowa City",2026-11-29T19:30:58.243Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 37",6,yes,"6
+Riverbend’s free Warm Flow Intro class lets me try hot yoga without spending anything (with Free First Friday coming up December 4 as another option), though I would still check class times, mat rental costs, and the cancellation policy before booking.","6
+Riverbend’s free Warm Flow Intro class lets me try hot yoga without spending anything (with Free First Friday coming up December 4 as another option), though I would still check class times, mat rental costs, and the cancellation policy before booking."
+38,A,"Free Hot Yoga in Iowa City",2026-11-29T19:31:04.472Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 38",6,yes,"6
+A free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, and the $25 intro week at Ember gives me a cheap next step if I like it, although I would still want to check for auto-renewal and mat rental fees before booking.","Setting up the student persona for the survey task.
+Setting up the student persona for the survey task.
+
+6
+A free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, and the $25 intro week at Ember gives me a cheap next step if I like it, although I would still want to check for auto-renewal and mat rental fees before booking."
+39,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:31:11.498Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 39",6,yes,"6
+Riverbend’s free intro class lets me try hot yoga without spending anything and the booking step is clear, though I would still want to check class times and any mat rental fee before committing.","Checking the output format and style preferences.
+Checking the output format and style preferences.
+
+6
+Riverbend’s free intro class lets me try hot yoga without spending anything and the booking step is clear, though I would still want to check class times and any mat rental fee before committing."
+40,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:31:22.125Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 40",6,yes,"6
+The free first class at Riverbend lets me try hot yoga without spending anything or buying a membership, though I still want to confirm what a mat rental or late cancellation might cost me before I book.","Setting up the persona rating format.
+Setting up the persona rating format.
+
+6
+The free first class at Riverbend lets me try hot yoga without spending anything or buying a membership, though I still want to confirm what a mat rental or late cancellation might cost me before I book."
+41,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:31:28.621Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 41",6,yes,"6
+A free first class at Riverbend that I can book online lets me try hot yoga without spending anything, and the $25 intro week at Ember is an affordable next step if I like it, though I would still want to check mat rental costs, cancellation rules, and auto-renewal first.","Checking the requested output format and preferences.
+Checking the requested output format and preferences.
+
+6
+A free first class at Riverbend that I can book online lets me try hot yoga without spending anything, and the $25 intro week at Ember is an affordable next step if I like it, though I would still want to check mat rental costs, cancellation rules, and auto-renewal first."
+42,A,"Free Hot Yoga in Iowa City",2026-11-29T19:31:34.441Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 42",6,yes,"6
+A free first class at Riverbend through a simple online booking lets me try hot yoga without risking any money, though the fictional-website disclaimer and the lack of a direct booking link on the page keep me from giving it a 7.","Setting up the student role-play.
+Setting up the student role-play.
+
+6
+A free first class at Riverbend through a simple online booking lets me try hot yoga without risking any money, though the fictional-website disclaimer and the lack of a direct booking link on the page keep me from giving it a 7."
+43,A,"Free Hot Yoga in Iowa City",2026-11-29T19:31:45.749Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 43",6,yes,"6
+The free first class at Riverbend Heat Studio lets me try hot yoga without spending anything and the $25 Ember week is an affordable next step, so I would likely book, although I would first want to confirm the price of a mat rental and where the studio is.","Planning the reply format.
+Planning the reply format.
+
+6
+The free first class at Riverbend Heat Studio lets me try hot yoga without spending anything and the $25 Ember week is an affordable next step, so I would likely book, although I would first want to confirm the price of a mat rental and where the studio is."
+44,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:31:51.987Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 44",6,yes,"6
+A free Riverbend intro class with no membership required lets me try hot yoga without spending anything, although the page is marked as a fictional business for a class, which would stop me from actually booking in real life and so my rating assumes the studios exist.","Reading a role-play prompt about hot yoga formatting.
+Reading a role-play prompt about hot yoga formatting.
+
+6
+A free Riverbend intro class with no membership required lets me try hot yoga without spending anything, although the page is marked as a fictional business for a class, which would stop me from actually booking in real life and so my rating assumes the studios exist."
+45,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:32:00.708Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 45",6,yes,"6
+The free intro class at Riverbend lets me try hot yoga without spending anything, and the $25 and $30 intro offers give me an affordable next step, though I would still want to check mat rental fees, cancellation rules, and auto-renewal before committing.","Checking the free class offers
+
+Checking the free class offers
+
+6
+The free intro class at Riverbend lets me try hot yoga without spending anything, and the $25 and $30 intro offers give me an affordable next step, though I would still want to check mat rental fees, cancellation rules, and auto-renewal before committing."
+46,A,"Free Hot Yoga in Iowa City",2026-11-29T19:32:12.160Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 46",6,yes,"6
+A free first class at Riverbend with a simple online booking, plus Ember’s Sunday pay-what-you-can option starting at $0, would let me try hot yoga with no financial risk, though I would still want to check location, availability, and any mat rental or late cancel fees before committing.","Planning the persona survey response format.
+Planning the persona survey response format.
+
+6
+A free first class at Riverbend with a simple online booking, plus Ember’s Sunday pay-what-you-can option starting at $0, would let me try hot yoga with no financial risk, though I would still want to check location, availability, and any mat rental or late cancel fees before committing."
+47,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:32:19.224Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 47",6,yes,"6
+A free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, and the cheap intro offers give me an affordable next step, though I would still want to confirm the booking details and open times before committing.","Weighing the persona's likely rating and the page's disclaimer
+
+Weighing the persona's likely rating and the page's disclaimer
+
+6
+A free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, and the cheap intro offers give me an affordable next step, though I would still want to confirm the booking details and open times before committing."
+48,A,"Free Hot Yoga in Iowa City",2026-11-29T19:32:25.423Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 48",6,yes,"6
+The free first class at Riverbend Heat Studio is exactly what I searched for and lets me try hot yoga at no cost with a simple online booking, though I am holding back one point because I am still unsure what a first heated class will feel like.","Checking the requested output format.
+Checking the requested output format.
+
+6
+The free first class at Riverbend Heat Studio is exactly what I searched for and lets me try hot yoga at no cost with a simple online booking, though I am holding back one point because I am still unsure what a first heated class will feel like."
+49,A,"Free Hot Yoga in Iowa City",2026-11-29T19:32:37.622Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 49",6,yes,"6
+A free first class at Riverbend Heat Studio is exactly what I searched for and lets me try hot yoga without spending anything, though I would still want to check the cancellation policy and mat rental fee before booking.","Weighing the free class options for a student
+
+Weighing the free class options for a student
+
+6
+A free first class at Riverbend Heat Studio is exactly what I searched for and lets me try hot yoga without spending anything, though I would still want to check the cancellation policy and mat rental fee before booking."
+50,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:32:45.879Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 50",6,yes,"6
+The free Warm Flow Intro class at Riverbend Heat Studio lets me try hot yoga without spending anything, although I stop short of a 7 because I would still have to find where to book it and I am a little nervous about my first heated class.","Checking the free class offers on the studio page
+
+Checking the free class offers on the studio page
+
+6
+The free Warm Flow Intro class at Riverbend Heat Studio lets me try hot yoga without spending anything, although I stop short of a 7 because I would still have to find where to book it and I am a little nervous about my first heated class."
+51,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:32:52.858Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 51",6,yes,"6
+The free first class at Riverbend directly answers my search and lets me try hot yoga without spending anything, though I would still want to check the available class times, the location, and any mat or towel fees before booking.","Planning the reply format and style rules.
+Planning the reply format and style rules.
+
+6
+The free first class at Riverbend directly answers my search and lets me try hot yoga without spending anything, though I would still want to check the available class times, the location, and any mat or towel fees before booking."
+52,A,"Free Hot Yoga in Iowa City",2026-11-29T19:33:04.285Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 52",6,yes,"6
+I would likely book Riverbend’s free Warm Flow Intro class because it lets me try hot yoga without spending anything, though the page gives no direct booking link, location, or detail on whether I would need to pay for a mat rental at that first class.","Checking the class booking details and dates
+
+Checking the class booking details and dates
+
+6
+I would likely book Riverbend’s free Warm Flow Intro class because it lets me try hot yoga without spending anything, though the page gives no direct booking link, location, or detail on whether I would need to pay for a mat rental at that first class."
+53,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:33:12.134Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 53",6,yes,"6
+I would most likely book Riverbend’s free Warm Flow Intro or try Ember’s pay-what-you-can class today at 4 pm since either one lets me test hot yoga for nothing, though I am holding back a point because the page gives no booking links and leaves me unsure about extra costs such as towel rental.","Judging the page as the persona
+
+Judging the page as the persona
+
+6
+I would most likely book Riverbend’s free Warm Flow Intro or try Ember’s pay-what-you-can class today at 4 pm since either one lets me test hot yoga for nothing, though I am holding back a point because the page gives no booking links and leaves me unsure about extra costs such as towel rental."
+54,A,"Free Hot Yoga in Iowa City",2026-11-29T19:33:18.015Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 54",6,yes,"6
+The free first class at Riverbend lets me try hot yoga without spending anything, and the cheap intro offers give me an affordable next step if I like it, although I would still want to confirm mat rental costs, cancellation rules, and auto-renewal terms before booking.","Setting up the roleplay format.
+Setting up the roleplay format.
+
+6
+The free first class at Riverbend lets me try hot yoga without spending anything, and the cheap intro offers give me an affordable next step if I like it, although I would still want to confirm mat rental costs, cancellation rules, and auto-renewal terms before booking."
+55,A,"Free Hot Yoga in Iowa City",2026-11-29T19:33:29.055Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 55",6,yes,"6
+A free first class at Riverbend Heat Studio gives me a no-cost way to try hot yoga and the cheap intro weeks give me a next step, though I would want a direct booking link and confirmation that the offer is still available before going higher.","Setting the output format for the persona rating.
+Setting the output format for the persona rating.
+
+6
+A free first class at Riverbend Heat Studio gives me a no-cost way to try hot yoga and the cheap intro weeks give me a next step, though I would want a direct booking link and confirmation that the offer is still available before going higher."
+56,A,"Free Hot Yoga in Iowa City",2026-11-29T19:33:36.091Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 56",6,yes,"6
+A completely free first class at Riverbend Heat Studio lets me try hot yoga without risking any money, and I would only hold back from a 7 because I still need to check class times, available spots, and whether I would have to pay to rent a mat.","Reading the role-play setup and the stated format preferences.
+Reading the role-play setup and the stated format preferences.
+
+6
+A completely free first class at Riverbend Heat Studio lets me try hot yoga without risking any money, and I would only hold back from a 7 because I still need to check class times, available spots, and whether I would have to pay to rent a mat."
+57,A,"Free Hot Yoga in Iowa City",2026-11-29T19:33:42.163Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 57",6,yes,"6
+A free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, though I would still want to confirm the offer, check the cancellation policy, and make sure there is a convenient class time before booking.","6
+A free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, though I would still want to confirm the offer, check the cancellation policy, and make sure there is a convenient class time before booking."
+58,A,"Free Hot Yoga in Iowa City",2026-11-29T19:33:52.867Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 58",6,yes,"6
+A free first class at Riverbend Heat Studio lets me try hot yoga without risking any money, and the $25 week at Ember gives me a cheap next step if I like it, though I would still want to confirm any mat rental fee and cancellation rules before booking.","Checking formatting preferences for the role-play reply.
+Checking formatting preferences for the role-play reply.
+
+6
+A free first class at Riverbend Heat Studio lets me try hot yoga without risking any money, and the $25 week at Ember gives me a cheap next step if I like it, though I would still want to confirm any mat rental fee and cancellation rules before booking."
+59,A,"Free Hot Yoga in Iowa City",2026-11-29T19:33:59.534Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 59",6,yes,"6
+A free first class at Riverbend lets me try hot yoga without spending anything, and the cheap intro offers give me an affordable next step if I like it, though I would first confirm whether I need to pay for a mat rental.","Weighing a class date and the persona's rating
+
+Weighing a class date and the persona's rating
+
+6
+A free first class at Riverbend lets me try hot yoga without spending anything, and the cheap intro offers give me an affordable next step if I like it, though I would first confirm whether I need to pay for a mat rental."
+60,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:34:06.842Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 60",6,yes,"6
+A free Warm Flow Intro class at Riverbend that I can book online is an easy, low-risk way to try hot yoga on my budget, although I would want to confirm the class times and any late cancellation fee before committing.","Checking the role-play's style preferences before answering
+
+Checking the role-play's style preferences before answering
+
+6
+A free Warm Flow Intro class at Riverbend that I can book online is an easy, low-risk way to try hot yoga on my budget, although I would want to confirm the class times and any late cancellation fee before committing."
+61,A,"Free Hot Yoga in Iowa City",2026-11-29T19:34:17.804Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 61",6,yes,"6
+As a curious student on a tight budget, I would very likely book Riverbend’s free Warm Flow Intro class because it costs nothing and the page makes the next step clear, though the lack of class times, a direct booking link, or rental costs for gear like towels keeps me from a 7.","6
+As a curious student on a tight budget, I would very likely book Riverbend’s free Warm Flow Intro class because it costs nothing and the page makes the next step clear, though the lack of class times, a direct booking link, or rental costs for gear like towels keeps me from a 7."
+62,A,"Free Hot Yoga in Iowa City",2026-11-29T19:34:23.972Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 62",6,yes,"6
+A free first class at Riverbend with a simple online booking step lets me try hot yoga without spending anything, and the cheap intro weeks give me an affordable next step if I like it, though I would still want to check mat rental fees and cancellation terms before booking.","Setting up the Iowa student persona.
+Setting up the Iowa student persona.
+
+6
+A free first class at Riverbend with a simple online booking step lets me try hot yoga without spending anything, and the cheap intro weeks give me an affordable next step if I like it, though I would still want to check mat rental fees and cancellation terms before booking."
+63,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:34:29.781Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 63",6,yes,"6
+A completely free first class at Riverbend Heat Studio that I can reserve online, with cheap intro weeks to follow if I like it, makes trying hot yoga feel low-risk on my budget, though I would check for automatic renewal and cancellation fees before booking.","Setting up a student's likelihood rating format.
+Setting up a student's likelihood rating format.
+
+6
+A completely free first class at Riverbend Heat Studio that I can reserve online, with cheap intro weeks to follow if I like it, makes trying hot yoga feel low-risk on my budget, though I would check for automatic renewal and cancellation fees before booking."
+64,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:34:41.690Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 64",6,yes,"6
+Riverbend Heat Studio’s free online-bookable intro class lets me try hot yoga without spending anything, which makes booking an easy call, although I would first want to confirm the time and any extra costs such as a mat rental.","Checking the page's details and persona framing
+
+Checking the page's details and persona framing
+
+6
+Riverbend Heat Studio’s free online-bookable intro class lets me try hot yoga without spending anything, which makes booking an easy call, although I would first want to confirm the time and any extra costs such as a mat rental."
+65,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:34:47.784Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 65",6,yes,"6
+Riverbend’s free Warm Flow Intro class lets me try hot yoga online booking and all without spending anything or committing to a membership, though I would still check for automatic renewal, cancellation fees, and mat rental costs before reserving a spot.","Checking the requested output format for the persona.
+Checking the requested output format for the persona.
+
+6
+Riverbend’s free Warm Flow Intro class lets me try hot yoga online booking and all without spending anything or committing to a membership, though I would still check for automatic renewal, cancellation fees, and mat rental costs before reserving a spot."
+66,A,"Free Hot Yoga in Iowa City",2026-11-29T19:34:54.019Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 66",6,yes,"6
+The free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, and the $25 week at Ember gives me a cheap next step if I like it, although I still need to check class times, location, and whether renting a mat or towel costs extra.","Reviewing the role-play setup.
+Reviewing the role-play setup.
+
+6
+The free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, and the $25 week at Ember gives me a cheap next step if I like it, although I still need to check class times, location, and whether renting a mat or towel costs extra."
+67,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:35:05.751Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 67",6,yes,"6
+A genuinely free Warm Flow Intro class at Riverbend answers exactly what I searched for and lets me try hot yoga without spending anything, although the lack of a direct booking link, address, or first-class details on this page keeps me from a 7.","Judging how a persona would rate a yoga offer
+
+Judging how a persona would rate a yoga offer
+
+6
+A genuinely free Warm Flow Intro class at Riverbend answers exactly what I searched for and lets me try hot yoga without spending anything, although the lack of a direct booking link, address, or first-class details on this page keeps me from a 7."
+68,A,"Free Hot Yoga in Iowa City",2026-11-29T19:35:13.589Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 68",6,yes,"6
+A free first class at Riverbend that I can book online lets me try hot yoga without spending anything, although I would still want to check the cancellation policy and mat rental fee, and the notice that this is a fictional class website keeps me from being completely sure.","Checking the class page details against the booking terms
+
+Checking the class page details against the booking terms
+
+6
+A free first class at Riverbend that I can book online lets me try hot yoga without spending anything, although I would still want to check the cancellation policy and mat rental fee, and the notice that this is a fictional class website keeps me from being completely sure."
+69,A,"Free Hot Yoga in Iowa City",2026-11-29T19:35:20.520Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 69",6,yes,"6
+The free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, which makes me very likely to book, although I would want to confirm the studio’s cancellation policy and what I need to bring (a mat rental is usually about $3) before committing.","Setting up the student roleplay and rating format.
+Setting up the student roleplay and rating format.
+
+6
+The free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, which makes me very likely to book, although I would want to confirm the studio’s cancellation policy and what I need to bring (a mat rental is usually about $3) before committing."
+70,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:35:32.920Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 70",6,yes,"6
+A free first class at Riverbend with no membership required lets me try hot yoga without risking any money, and the only things holding me back from a 7 are wanting to confirm that the offer is still available and does not come with an automatic renewal or late-cancel catch.","Checking style rules for the student's reply
+
+Checking style rules for the student's reply
+
+6
+A free first class at Riverbend with no membership required lets me try hot yoga without risking any money, and the only things holding me back from a 7 are wanting to confirm that the offer is still available and does not come with an automatic renewal or late-cancel catch."
+71,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:35:39.966Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 71",6,yes,"6
+I would very likely book Riverbend’s free Warm Flow Intro class because it lets me try hot yoga without spending anything, though I would first check for a mat rental fee, the late cancellation policy, and whether open spots fit my class schedule.","Checking the style rules against the studio page
+
+Checking the style rules against the studio page
+
+6
+I would very likely book Riverbend’s free Warm Flow Intro class because it lets me try hot yoga without spending anything, though I would first check for a mat rental fee, the late cancellation policy, and whether open spots fit my class schedule."
+72,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:35:47.825Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 72",6,yes,"6
+A completely free first class at Riverbend with no membership required is an easy, low-risk way to try hot yoga on a tight budget, though I would still want to check the class times, any mat rental fee, and the cancellation policy before booking.","Checking the reply's format and the cost math
+
+Checking the reply's format and the cost math
+
+6
+A completely free first class at Riverbend with no membership required is an easy, low-risk way to try hot yoga on a tight budget, though I would still want to check the class times, any mat rental fee, and the cancellation policy before booking."
+73,A,"Free Hot Yoga in Iowa City",2026-11-29T19:35:58.718Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 73",6,yes,"6
+A free first class at Riverbend, plus a pay-what-you-can option starting at $0, lets me try hot yoga without risking any money, though I would still want to check locations, booking details, and any auto-renewal terms before committing.","Checking local free hot yoga options
+
+Checking local free hot yoga options
+
+6
+A free first class at Riverbend, plus a pay-what-you-can option starting at $0, lets me try hot yoga without risking any money, though I would still want to check locations, booking details, and any auto-renewal terms before committing."
+74,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:36:05.382Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 74",6,yes,"6
+Riverbend’s free Warm Flow Intro class lets me try hot yoga online-booked and at no cost, which suits my budget, though I would first want to check the booking details, location, and any mat rental or late-cancel fees.","Judging a fictional class page's appeal
+
+Judging a fictional class page's appeal
+
+6
+Riverbend’s free Warm Flow Intro class lets me try hot yoga online-booked and at no cost, which suits my budget, though I would first want to check the booking details, location, and any mat rental or late-cancel fees."
+75,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:36:11.926Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 75",6,yes,"6
+A completely free first class that I can book online at Riverbend Heat Studio makes trying hot yoga nearly risk-free on my budget, though I would still want to check when the intro class is offered and whether renting a mat or any auto-renewal could cost me something.","Checking the user's formatting preferences before answering.
+Checking the user's formatting preferences before answering.
+
+6
+A completely free first class that I can book online at Riverbend Heat Studio makes trying hot yoga nearly risk-free on my budget, though I would still want to check when the intro class is offered and whether renting a mat or any auto-renewal could cost me something."
+76,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:36:24.010Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 76",6,yes,"6
+The free Warm Flow Intro class at Riverbend Heat Studio gives me exactly what I searched for with no membership required, so I would likely book it, although I would first check the cancellation policy to avoid surprise costs.","Checking the page against the search and the first-class offer
+
+Checking the page against the search and the first-class offer
+
+6
+The free Warm Flow Intro class at Riverbend Heat Studio gives me exactly what I searched for with no membership required, so I would likely book it, although I would first check the cancellation policy to avoid surprise costs."
+77,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:36:29.433Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 77",6,yes,"6
+The free first class at Riverbend lets me try hot yoga without spending anything and the steps are clear, though I would still check the mat rental cost and cancellation policy before booking.","Setting up the booking-likelihood rating role.
+Setting up the booking-likelihood rating role.
+
+6
+The free first class at Riverbend lets me try hot yoga without spending anything and the steps are clear, though I would still check the mat rental cost and cancellation policy before booking."
+78,A,"Free Hot Yoga in Iowa City",2026-11-29T19:36:35.273Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 78",6,yes,"6
+The free first class at Riverbend lets me try hot yoga without spending anything, so I would probably book it, although I would first want to confirm the offer and open class times with the studio because the page does not link to booking or show a schedule for the intro class.","Planning the persona reply format.
+Planning the persona reply format.
+
+6
+The free first class at Riverbend lets me try hot yoga without spending anything, so I would probably book it, although I would first want to confirm the offer and open class times with the studio because the page does not link to booking or show a schedule for the intro class."
+79,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:36:46.303Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 79",6,yes,"6
+I would very likely book Riverbend Heat Studio’s free Warm Flow Intro class because it lets me try hot yoga online without spending anything, although I would still check the cancellation policy and confirm that nothing renews automatically.","6
+I would very likely book Riverbend Heat Studio’s free Warm Flow Intro class because it lets me try hot yoga online without spending anything, although I would still check the cancellation policy and confirm that nothing renews automatically."
+80,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:36:52.978Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 80",6,yes,"6
+A completely free intro class at Riverbend lets me try hot yoga without risking any money, and the only things holding me back from a 7 are needing a mat (or paying about $3 to rent one) and wanting to check for auto-renewal or late cancel rules before I book.","Applying the style preferences to the role-play reply
+
+Applying the style preferences to the role-play reply
+
+6
+A completely free intro class at Riverbend lets me try hot yoga without risking any money, and the only things holding me back from a 7 are needing a mat (or paying about $3 to rent one) and wanting to check for auto-renewal or late cancel rules before I book."
+81,A,"Free Hot Yoga in Iowa City",2026-11-29T19:37:00.692Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 81",6,yes,"6
+A free first class at Riverbend Heat Studio lets me try hot yoga without risking any money, although I would want a direct booking link and details on whether signing up requires a card before calling it a sure thing.","Checking the page's free-offer details against the persona
+
+Checking the page's free-offer details against the persona
+
+6
+A free first class at Riverbend Heat Studio lets me try hot yoga without risking any money, although I would want a direct booking link and details on whether signing up requires a card before calling it a sure thing."
+82,A,"Free Hot Yoga in Iowa City",2026-11-29T19:37:13.743Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 82",6,yes,"6
+A completely free first class at Riverbend Heat Studio lets me try hot yoga without risking any money, with cheap intro weeks to follow if I like it, though I would hold back from a 7 because the page does not give me a direct booking link or say what the free intro class is like and when it runs.","Settling on how to word the persona rating
+
+Settling on how to word the persona rating
+
+6
+A completely free first class at Riverbend Heat Studio lets me try hot yoga without risking any money, with cheap intro weeks to follow if I like it, though I would hold back from a 7 because the page does not give me a direct booking link or say what the free intro class is like and when it runs."
+83,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:37:19.980Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 83",6,yes,"6
+As a curious student on a tight budget, I would very likely book Riverbend Heat Studio’s free Warm Flow Intro class because it costs nothing and lets me test heated yoga before deciding whether a paid intro offer is worth it, though not knowing how hard the first class will feel keeps me from giving a 7.","6
+As a curious student on a tight budget, I would very likely book Riverbend Heat Studio’s free Warm Flow Intro class because it costs nothing and lets me test heated yoga before deciding whether a paid intro offer is worth it, though not knowing how hard the first class will feel keeps me from giving a 7."
+84,A,"Free Hot Yoga in Iowa City",2026-11-29T19:37:25.405Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 84",6,yes,"6
+The free Warm Flow Intro class at Riverbend Heat Studio lets me try hot yoga without spending anything and the steps to book it online are clear, though I would want a direct booking link and a quick check that the offer is still current before calling it a sure thing.","6
+The free Warm Flow Intro class at Riverbend Heat Studio lets me try hot yoga without spending anything and the steps to book it online are clear, though I would want a direct booking link and a quick check that the offer is still current before calling it a sure thing."
+85,A,"Free Hot Yoga in Iowa City",2026-11-29T19:37:37.402Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 85",6,yes,"6
+The free first class at Riverbend Heat Studio lets me try hot yoga without spending anything and gives me a cheap path forward if I like it, but I stop short of a 7 because the page shows no direct booking link or class times for the Warm Flow Intro.","Rating the page against a student's budget
+
+Rating the page against a student's budget
+
+6
+The free first class at Riverbend Heat Studio lets me try hot yoga without spending anything and gives me a cheap path forward if I like it, but I stop short of a 7 because the page shows no direct booking link or class times for the Warm Flow Intro."
+86,A,"Free Hot Yoga in Iowa City",2026-11-29T19:37:44.535Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 86",6,yes,"6
+A free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, and the cheap intro offers give me an affordable next step if I like it, although I would still want to check booking availability and mat rental costs first.","Setting up a rating in a persona.
+Setting up a rating in a persona.
+
+6
+A free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, and the cheap intro offers give me an affordable next step if I like it, although I would still want to check booking availability and mat rental costs first."
+87,A,"Free Hot Yoga in Iowa City",2026-11-29T19:37:52.083Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 87",6,yes,"6
+A completely free first class at Riverbend that I can book online answers exactly what I searched for, with cheap intro offers to follow if I like it, though I am holding back a point because I have never tried hot yoga and would want to know what to expect and check cancellation and renewal terms first.","Weighing the fictional-site disclaimer against the role-play
+
+Weighing the fictional-site disclaimer against the role-play
+
+6
+A completely free first class at Riverbend that I can book online answers exactly what I searched for, with cheap intro offers to follow if I like it, though I am holding back a point because I have never tried hot yoga and would want to know what to expect and check cancellation and renewal terms first."
+88,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:38:04.085Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 88",6,yes,"6
+A free intro class at Riverbend that I can book online, with no membership required, is an easy yes on a tight budget, though I would first check whether I need to pay for a mat rental or could get charged for canceling late.","Weighing the persona's reply against the fictional-site disclaimer
+
+Weighing the persona's reply against the fictional-site disclaimer
+
+6
+A free intro class at Riverbend that I can book online, with no membership required, is an easy yes on a tight budget, though I would first check whether I need to pay for a mat rental or could get charged for canceling late."
+89,A,"Free Hot Yoga in Iowa City",2026-11-29T19:38:11.569Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 89",6,yes,"6
+A free first class at Riverbend with no stated catch lets me try hot yoga without spending anything, and the cheap intro weeks give me an affordable next step if I like it, though I would check for auto-renewal and open spots before booking.","Checking the page's event dates against today
+
+Checking the page's event dates against today
+
+6
+A free first class at Riverbend with no stated catch lets me try hot yoga without spending anything, and the cheap intro weeks give me an affordable next step if I like it, though I would check for auto-renewal and open spots before booking."
+90,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:38:18.622Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 90",6,yes,"6
+A free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, and the pay-what-you-can Sunday class gives me a cheap backup, though I would check mat rental fees and cancellation rules before booking.","Weighing a persona's rating for hot yoga.
+Weighing a persona's rating for hot yoga.
+
+6
+A free first class at Riverbend Heat Studio lets me try hot yoga without spending anything, and the pay-what-you-can Sunday class gives me a cheap backup, though I would check mat rental fees and cancellation rules before booking."
+91,A,"Free Hot Yoga in Iowa City",2026-11-29T19:38:30.667Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 91",6,yes,"6
+As a curious student on a tight budget, I would very likely book the free Warm Flow Intro class at Riverbend Heat Studio because it lets me try hot yoga without spending anything, and the $25 intro week at Ember gives me an affordable next step if I like it.","Reading the request and its output rules.
+Reading the request and its output rules.
+
+6
+As a curious student on a tight budget, I would very likely book the free Warm Flow Intro class at Riverbend Heat Studio because it lets me try hot yoga without spending anything, and the $25 intro week at Ember gives me an affordable next step if I like it."
+92,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:38:37.926Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 92",6,yes,"6
+Riverbend’s free intro class lets me try hot yoga without spending anything, which is exactly what I searched for, though I would still check how to book it (the page gives no link, address, or schedule) and would hold off on the paid intro weeks until I knew I liked it, especially with finals coming up.","Planning the student role-play and rating format.
+Planning the student role-play and rating format.
+
+6
+Riverbend’s free intro class lets me try hot yoga without spending anything, which is exactly what I searched for, though I would still check how to book it (the page gives no link, address, or schedule) and would hold off on the paid intro weeks until I knew I liked it, especially with finals coming up."
+93,A,"Free Hot Yoga in Iowa City",2026-11-29T19:38:45.034Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 93",6,yes,"6
+A free first class at Riverbend Heat Studio (plus a Free First Friday coming up on December 4) lets me try hot yoga without spending anything, though I stop short of a 7 because the page does not show me a direct booking link, class times for the intro class, or where the studio is.","Checking the class page's dates and details
+
+Checking the class page's dates and details
+
+6
+A free first class at Riverbend Heat Studio (plus a Free First Friday coming up on December 4) lets me try hot yoga without spending anything, though I stop short of a 7 because the page does not show me a direct booking link, class times for the intro class, or where the studio is."
+94,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:38:55.616Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 94",6,yes,"6
+The first Warm Flow Intro class at Riverbend Heat Studio is free, so I can find out whether I like hot yoga without risking any money, although I would check how to book and whether mat rental or late cancel fees apply before committing.","Adopting a student persona to rate a hot yoga class.
+Adopting a student persona to rate a hot yoga class.
+
+6
+The first Warm Flow Intro class at Riverbend Heat Studio is free, so I can find out whether I like hot yoga without risking any money, although I would check how to book and whether mat rental or late cancel fees apply before committing."
+95,A,"Free Hot Yoga in Iowa City",2026-11-29T19:39:03.008Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 95",6,yes,"6
+A completely free first class at Riverbend, with a clear way to book it online, is an easy, no-risk way for me to try hot yoga on a tight budget, though I would still want to confirm that the offer is current and check the cancellation policy before reserving a spot.","Checking the reply format for a class simulation.
+Checking the reply format for a class simulation.
+
+6
+A completely free first class at Riverbend, with a clear way to book it online, is an easy, no-risk way for me to try hot yoga on a tight budget, though I would still want to confirm that the offer is current and check the cancellation policy before reserving a spot."
+96,A,"Free Hot Yoga in Iowa City",2026-11-29T19:39:09.270Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 96",6,yes,"6
+A completely free first class at Riverbend Heat Studio lets me try hot yoga without risking any money, and the only things holding me back from a 7 are that the page says it is a fictional class website and that I would still need to confirm the offer is available before booking.","Setting up a student survey role-play.
+Setting up a student survey role-play.
+
+6
+A completely free first class at Riverbend Heat Studio lets me try hot yoga without risking any money, and the only things holding me back from a 7 are that the page says it is a fictional class website and that I would still need to confirm the offer is available before booking."
+97,A,"Free Hot Yoga in Iowa City",2026-11-29T19:39:21.353Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 97",6,yes,"6
+A free first class at Riverbend Heat Studio with simple online booking lets me try hot yoga without spending anything, though I am holding back from a 7 because the page does not say whether I need to enter a card, pay for a mat or towel, or watch for auto-renewal on that free class.","Checking a free class schedule
+
+Checking a free class schedule
+
+6
+A free first class at Riverbend Heat Studio with simple online booking lets me try hot yoga without spending anything, though I am holding back from a 7 because the page does not say whether I need to enter a card, pay for a mat or towel, or watch for auto-renewal on that free class."
+98,A,"Free Hot Yoga in Iowa City",2026-11-29T19:39:28.308Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 98",6,yes,"6
+I would very likely book Riverbend’s free Warm Flow Intro class because it costs nothing and lets me try hot yoga before paying, though the page’s notice that it is fictional and my nerves about a first heated class keep me from a 7.","6
+I would very likely book Riverbend’s free Warm Flow Intro class because it costs nothing and lets me try hot yoga before paying, though the page’s notice that it is fictional and my nerves about a first heated class keep me from a 7."
+99,A,"Free Hot Yoga in Iowa City",2026-11-29T19:39:34.138Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-a.txt","Batch 2 screenshot, trial 99",6,yes,"6
+The free first class at Riverbend Heat Studio is exactly what I searched for and lets me try hot yoga at no cost, though I would still want to confirm the booking details and any mat rental fee before reserving a spot.","6
+The free first class at Riverbend Heat Studio is exactly what I searched for and lets me try hot yoga at no cost, though I would still want to confirm the booking details and any mat rental fee before reserving a spot."
+100,B,"Free Hot Yoga in Iowa City, No Membership Required",2026-11-29T19:39:46.446Z,2026-11-29,"Claude Sonnet 5.5","Medium (app default)","claude.ai web, new incognito chat","ab-test/headline/prompt-b.txt","Batch 2 screenshot, trial 100",6,yes,"6
+A free first class at Riverbend with no membership required lets me try hot yoga at no cost, though I would want to confirm the offer and any auto-renewal terms on the studio’s own booking page, since this page does not link to it directly.","Weighing the studio's free-class offers against the date
+
+Weighing the studio's free-class offers against the date
+
+6
+A free first class at Riverbend with no membership required lets me try hot yoga at no cost, though I would want to confirm the offer and any auto-renewal terms on the studio’s own booking page, since this page does not link to it directly."
